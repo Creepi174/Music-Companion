@@ -1,4 +1,4 @@
-# music_companion
+# music_companion design doc
 
 # design
 - maybe änlich wie nextcloud als tray only app und das main fenster ist der "editor"
